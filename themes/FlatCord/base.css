@@ -7,7 +7,7 @@
 }
 
 :root {
-  --version: "v0.3.24 (111126)";
+  --version: "v0.3.25 (181126)";
 
   /* kształt awatarów - 0px kwadratowe, 100px okragle*/
   --avatars: 0px;
@@ -1369,6 +1369,10 @@ badge unread/ping Home Icon*/
   color: #FFFFFF !important;
 }
 
+.container_NKPmfZ {
+  border-radius: 0;
+}
+
 /* shop nowe  */
 .link_zln_tS[href="/shop"] .newBadge_SMljHk {
   right: 0px !important;
@@ -1418,6 +1422,14 @@ badge unread/ping Home Icon*/
 
 .privateChannels_u88IQl .channel_zln_tS:not(.dm_zln_tS) .link_zln_tS[href="/quest-home"] .numberBadge_lMvXrQ[style*="background-color: var(--blurple-50)"] {
   transform: translate(60%, -100%) !important
+}
+
+.privateChannels_u88IQl .channel_zln_tS:not(.dm_zln_tS) .link_zln_tS[href="/quest-home"] .numberBadge_lMvXrQ[style*="background-color: var(--status-positive)"] {
+  transform: translate(60%, 30%) !important
+}
+
+.privateChannels_u88IQl .channel_zln_tS:not(.dm_zln_tS) .link_zln_tS[href="/quest-home"] .numberBadge_lMvXrQ[style*="background-color: var(--status-warning)"] {
+  transform: translate(-80%, 30%) !important
 }
 
 .privateChannels_u88IQl .channel_zln_tS:not(.dm_zln_tS) .link_zln_tS[href="/quest-home"] .numberBadge_lMvXrQ[style*="background-color: var(--status-danger)"] {
@@ -2007,32 +2019,20 @@ Age restricted channel notification*/
 
 /* quests  */
 
-.postEnrollmentBackground__24e2c {
+.postEnrollmentBackground_ZzrVHV {
   background-color: var(--titlebar);
   border-top: none;
   background-image: none !important;
 }
 
 .container_e8rJ7m {
-  margin-top: 15px;
-  padding-bottom: 20px;
-}
-
-.inner_loRtN1 {
-  box-shadow: none !important;
-}
-
-.headerBarContent_tSk_LE {
-  padding-right: 0;
+  margin-top: 10px;
+  /* padding-bottom: 5px; */
 }
 
 .heroWrapper_ZTJWQo {
-  /* margin-bottom: 15px; */
-  display: none;
-}
-
-.shelfCardQuest_kY8v10 {
-  background-color: var(--guildlistcolor);
+  margin-bottom: 15px;
+  /* display: none; */
 }
 
 .progress_loRtN1[stroke*="var(--status-positive)"] {
