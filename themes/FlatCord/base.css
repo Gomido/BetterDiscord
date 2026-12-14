@@ -7,7 +7,7 @@
 }
 
 :root {
-  --version: "v0.3.25 (181126)";
+  --version: "v0.3.26 (141226)";
 
   /* kształt awatarów - 0px kwadratowe, 100px okragle*/
   --avatars: 0px;
@@ -1240,6 +1240,7 @@ badge unread/ping Home Icon*/
   font-weight: 500;
 }
 
+.primary_4guu7-,
 .iconBadge_rwEpIL,
 .numberBadge_lMvXrQ {
   background-color: var(--accentcolor) !important;
@@ -3086,8 +3087,9 @@ h3.membersGroup_86es0b:has(svg) {
   border: 1px solid var(--channellistcolor);
 }
 
+.scroller_Bce46W .acknowledgedBadgeLabel_gLFXov,
 .scroller_Bce46W .premiumOfferWithTimerAcknowledgedBadge_gLFXov svg,
-.privateChannels_u88IQl .premiumTrialBadge_gLFXov .eyebrow_cf4812 {
+.scroller_Bce46W .premiumTrialBadge_gLFXov .eyebrow_cf4812 {
   display: none;
 }
 
@@ -4222,6 +4224,9 @@ h3.membersGroup_86es0b:has(svg) {
   padding: 0;
 }
 
+.scroller_dvN-MP{
+  padding: 0;
+}
 /* invite modal  */
 .modalContainer_4hnqn0 {
   margin: 0
