@@ -7,7 +7,7 @@
 }
 
 :root {
-  --version: "v0.3.26 (141226)";
+  --version: "v0.3.26 (271226)";
 
   /* kształt awatarów - 0px kwadratowe, 100px okragle*/
   --avatars: 0px;
@@ -1400,7 +1400,7 @@ badge unread/ping Home Icon*/
 }
 
 .link_zln_tS[href="/store"] .expressive_4guu7- {
-  width: 11px !important;
+  width: 14px !important;
   height: 11px !important;
   border: 2px solid var(--channellistcolor);
   background-color: var(--accentcolor);
@@ -1421,27 +1421,56 @@ badge unread/ping Home Icon*/
   margin: 0px !important
 }
 
-.privateChannels_u88IQl .channel_zln_tS:not(.dm_zln_tS) .link_zln_tS[href="/quest-home"] .numberBadge_lMvXrQ[style*="background-color: var(--blurple-50)"] {
-  transform: translate(60%, -100%) !important
-}
-
-.privateChannels_u88IQl .channel_zln_tS:not(.dm_zln_tS) .link_zln_tS[href="/quest-home"] .numberBadge_lMvXrQ[style*="background-color: var(--status-positive)"] {
-  transform: translate(60%, 30%) !important
-}
-
-.privateChannels_u88IQl .channel_zln_tS:not(.dm_zln_tS) .link_zln_tS[href="/quest-home"] .numberBadge_lMvXrQ[style*="background-color: var(--status-warning)"] {
-  transform: translate(-80%, 30%) !important
-}
-
 .privateChannels_u88IQl .channel_zln_tS:not(.dm_zln_tS) .link_zln_tS[href="/quest-home"] .numberBadge_lMvXrQ[style*="background-color: var(--status-danger)"] {
-  transform: translate(-200%, -180%) !important;
-  width: 7px !important;
-  height: 7px !important;
-  /* border: 2px solid var(--channellistcolor); */
+  transform: translate(-140%, -110%) !important;
+  box-shadow: none;
+  border: 2px solid var(--channellistcolor);
+  width: 11px !important;
+  height: 11px !important;
   min-height: unset;
   min-width: unset;
   padding: 0;
-  font-size: 0
+  font-size: 0;
+  background-color: var(--dnd) !important;
+}
+
+.privateChannels_u88IQl .channel_zln_tS:not(.dm_zln_tS) .link_zln_tS[href="/quest-home"] .numberBadge_lMvXrQ[style*="background-color: var(--status-warning)"] {
+  transform: translate(-80%, -110%) !important;
+  box-shadow: none;
+  border: 2px solid var(--channellistcolor);
+  width: 11px !important;
+  height: 11px !important;
+  min-height: unset;
+  min-width: unset;
+  padding: 0;
+  font-size: 0;
+  background-color: var(--idle) !important;
+}
+
+.privateChannels_u88IQl .channel_zln_tS:not(.dm_zln_tS) .link_zln_tS[href="/quest-home"] .numberBadge_lMvXrQ[style*="background-color: var(--status-positive)"] {
+  transform: translate(-160%, -110%) !important;
+  box-shadow: none;
+  border: 2px solid var(--channellistcolor);
+  width: 11px !important;
+  height: 11px !important;
+  min-height: unset;
+  min-width: unset;
+  padding: 0;
+  font-size: 0;
+  background-color: var(--online) !important;
+}
+
+.privateChannels_u88IQl .channel_zln_tS:not(.dm_zln_tS) .link_zln_tS[href="/quest-home"] .numberBadge_lMvXrQ[style*="background-color: var(--blurple-50)"] {
+  transform: translate(-20%, -110%) !important;
+  box-shadow: none;
+  border: 2px solid var(--channellistcolor);
+  width: 11px !important;
+  height: 11px !important;
+  min-height: unset;
+  min-width: unset;
+  padding: 0;
+  font-size: 0;
+  background-color: var(--blurple-50) !important;
 }
 
 /* 5. Channels */
@@ -2501,6 +2530,21 @@ Age restricted channel notification*/
   border-radius: 0;
 }
 
+/* media player  */
+.progressToPlayheadBar_bktSrU,
+.barFill_p3RiOL {
+  background: var(--accentcolor) !important;
+}
+
+.bufferedBar_bktSrU {
+  background-color: var(--white5);
+}
+
+.playhead_bktSrU,
+.volumeSlider_hFq1lM .controlSlider_hFq1lM .controlSliderThumb_hFq1lM {
+  box-shadow: none;
+}
+
 /* 8.l. Text Area */
 .scrollableContainer_2x8-Qn,
 .slateTextArea_q99V_- {
@@ -3352,16 +3396,27 @@ h3.membersGroup_86es0b:has(svg) {
 .message_LE5yVN .visualMediaItemContainer_idVBIj {
   padding: 2px;
   width: fit-content;
-  height: fit-content;
   border-radius: 0;
 }
 
-.disableInteraction_SY_P2T .visualMediaItemContainer_idVBIj .imageContent_j9Vvzj {
-  max-width: 300px !important;
+.disableInteraction_SY_P2T .visualMediaItemContainer_idVBIj .imageContent_j9Vvzj,
+.disableInteraction_SY_P2T .container_uEFz2z.isComponentsV2_uEFz2z {
+  max-width: 350px !important;
 }
 
-.disableInteraction_SY_P2T .oneByOneGridSingle_idVBIj {
-  max-width: 100%;
+.disableInteraction_SY_P2T .imageWrapper_W6wEGA {
+  max-width: 350px;
+  width: fit-content !important;
+}
+
+/* pinned embeds */
+.messagesPopoutWrap_6bgemo .container_uEFz2z.isComponentsV2_uEFz2z {
+  max-width: 330px;
+}
+
+/* inbox unreads embeds */
+.container_uTMZTY .container_uEFz2z.isComponentsV2_uEFz2z {
+  max-width: 430px;
 }
 
 /* 16.b. Emoji Picker and Reactions */
@@ -4224,9 +4279,10 @@ h3.membersGroup_86es0b:has(svg) {
   padding: 0;
 }
 
-.scroller_dvN-MP{
+.scroller_dvN-MP {
   padding: 0;
 }
+
 /* invite modal  */
 .modalContainer_4hnqn0 {
   margin: 0
@@ -4491,15 +4547,13 @@ span.clanTag_Iy0c7A,
 /* 21.a.19. Status Everywhere */
 /* 21.a.20. Guild and Friend Removal Alerts */
 /* 21.a.21. Hide chat buttons 🠗*/
-.button_2x8-Qn[aria-label="Add Media"],
-.button_2x8-Qn[aria-label="Dodaj multimedia"],
 .button_2x8-Qn[aria-label="Give a Gift"],
-.button_2x8-Qn[aria-label="Send a gift"],
 .button_2x8-Qn[aria-label="Podaruj prezent"],
+.button_2x8-Qn[aria-label="Send a Gift"],
 .button_2x8-Qn[aria-label="Wyślij prezent"],
-.button_2x8-Qn[aria-label="Open GIF picker"],
+.button_2x8-Qn[aria-label="Open GIF Picker"],
 .button_2x8-Qn[aria-label="Otwórz wybieranie GIF-ów"],
-.button_2x8-Qn[aria-label="Open sticker picker"],
+.button_2x8-Qn[aria-label="Open Sticker Picker"],
 .button_2x8-Qn[aria-label="Otwórz wybór naklejek"],
 .buttonContainer_s8hOwn {
   display: none !important;
