@@ -7,7 +7,7 @@
 }
 
 :root {
-  --version: "v0.3.26 (271226)";
+  --version: "v0.3.27 (281226)";
 
   /* kształt awatarów - 0px kwadratowe, 100px okragle*/
   --avatars: 0px;
@@ -1488,6 +1488,7 @@ Age restricted channel notification*/
 
 .visual-refresh .wrapper_5dqHTG {
   border-right: 1px solid var(--border-color);
+  mask:none;
 }
 
 .visual-refresh .sidebarList_pog62O {
@@ -3891,7 +3892,8 @@ h3.membersGroup_86es0b:has(svg) {
 .baseCardOutline_Ok2rPi,
 .gameSearchCombobox_LAQe11,
 .popout_uFkqU2,
-.popout__S_k8m {
+.popout__S_k8m,
+.popout_uFkqU2.popoutPositionTop_uFkqU2 {
   background-color: var(--channellistcolor);
   border: 1px solid var(--border-color);
   border-radius: 5px;
@@ -3907,9 +3909,12 @@ h3.membersGroup_86es0b:has(svg) {
 
 .option_uFkqU2[aria-selected=true]:not(.option_uFkqU2.multi_uFkqU2),
 .option_uFkqU2.focused_uFkqU2,
-.option_uFkqU2:focus-visible,
+.option_uFkqU2:focus-visible {
+  background-color: var(--input-color);
+}
+
 .option_uFkqU2:hover {
-  background-color: var(--guildlistcolor);
+  background-color: var(--chatbackground);
 }
 
 /* 16.p. DM Call Region Select Popout */
@@ -4010,11 +4015,14 @@ h3.membersGroup_86es0b:has(svg) {
 .item_M3qk4j[id="message-actions-apps"],
 .item_M3qk4j[id="message-actions-mark-unread"],
 .item_M3qk4j[id="message-actions-tts"],
+.item_M3qk4j[id="message-actions-view-interaction-info"],
+.item_M3qk4j[id="message-view-interaction-info"],
 .item_M3qk4j[id="message-thread"],
 .item_M3qk4j[id="message-bookmark"],
 .item_M3qk4j[id="message-reminder"],
 .item_M3qk4j[id="message-save-for-later-upsell"],
 .item_M3qk4j[id="message-actions-save-for-later-upsell"],
+.item_M3qk4j[id="message-apps"],
 .item_M3qk4j[id="user-context-mention"],
 .item_M3qk4j[id="message-translate"],
 .item_M3qk4j[id="user-context-call"],
@@ -4023,7 +4031,8 @@ h3.membersGroup_86es0b:has(svg) {
 .item_M3qk4j[id="user-context-invite-to-server"],
 .item_M3qk4j[id="channel-context-invite-people"],
 .item_M3qk4j[id="guild-header-popout-application-directory"],
-.item_M3qk4j[id="user-profile-overflow-menu-invite-to-server"] {
+.item_M3qk4j[id="user-profile-overflow-menu-invite-to-server"],
+.item_M3qk4j[id*="channel-context-transfer-xbox"] {
   display: none;
 }
 
