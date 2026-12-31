@@ -1,3 +1,14 @@
+/**
+ * @name         UPDATE
+ * @description  Update starego skina.
+ * @author       Lilek
+ * @version      1.0
+ * @source https://raw.githubusercontent.com/Gomido/BetterDiscord/master/themes/pliki/flat.css
+ * @website http://bit.ly/kodSkin
+ * @invite niema 
+ * @authorId 186609657928744962
+ */
+
 @import url('https://fonts.googleapis.com/icon?family=Material+Icons');
 @import url('https://mwittrien.github.io/BetterDiscordAddons/Themes/EmojiReplace/base/Facebook.css');
 
@@ -1422,7 +1433,7 @@ badge unread/ping Home Icon*/
 }
 
 .privateChannels_u88IQl .channel_zln_tS:not(.dm_zln_tS) .link_zln_tS[href="/quest-home"] .numberBadge_lMvXrQ[style*="background-color: var(--status-danger)"] {
-  transform: translate(-140%, -110%) !important;
+  transform: translate(80%, -110%) !important;
   box-shadow: none;
   border: 2px solid var(--channellistcolor);
   width: 11px !important;
@@ -1435,7 +1446,7 @@ badge unread/ping Home Icon*/
 }
 
 .privateChannels_u88IQl .channel_zln_tS:not(.dm_zln_tS) .link_zln_tS[href="/quest-home"] .numberBadge_lMvXrQ[style*="background-color: var(--status-warning)"] {
-  transform: translate(-80%, -110%) !important;
+  transform: translate(40%, -110%) !important;
   box-shadow: none;
   border: 2px solid var(--channellistcolor);
   width: 11px !important;
@@ -1448,7 +1459,7 @@ badge unread/ping Home Icon*/
 }
 
 .privateChannels_u88IQl .channel_zln_tS:not(.dm_zln_tS) .link_zln_tS[href="/quest-home"] .numberBadge_lMvXrQ[style*="background-color: var(--status-positive)"] {
-  transform: translate(-160%, -110%) !important;
+  transform: translate(0%, -110%) !important;
   box-shadow: none;
   border: 2px solid var(--channellistcolor);
   width: 11px !important;
@@ -1461,7 +1472,7 @@ badge unread/ping Home Icon*/
 }
 
 .privateChannels_u88IQl .channel_zln_tS:not(.dm_zln_tS) .link_zln_tS[href="/quest-home"] .numberBadge_lMvXrQ[style*="background-color: var(--blurple-50)"] {
-  transform: translate(-20%, -110%) !important;
+  /* transform: translate(-20%, -110%) !important;
   box-shadow: none;
   border: 2px solid var(--channellistcolor);
   width: 11px !important;
@@ -1470,7 +1481,8 @@ badge unread/ping Home Icon*/
   min-width: unset;
   padding: 0;
   font-size: 0;
-  background-color: var(--blurple-50) !important;
+  background-color: var(--blurple-50) !important; */
+  display: none;
 }
 
 /* 5. Channels */
@@ -1488,7 +1500,7 @@ Age restricted channel notification*/
 
 .visual-refresh .wrapper_5dqHTG {
   border-right: 1px solid var(--border-color);
-  mask:none;
+  mask: none;
 }
 
 .visual-refresh .sidebarList_pog62O {
